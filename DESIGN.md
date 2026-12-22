@@ -17,7 +17,7 @@ When +1 is clicked, the View's click listener runs the handler the Controller ga
 
 ## Decisions and trade-offs
 
-- Pubsub is a seperate class so there is only one model.
+- Pubsub is a separate class so there are multiple models.
 - Controller receives model and view instead of creating them to allow for customization during testing and production without modifying the controller.
 - Use textContent instead of InnerHTML in view to avoid HTML injections.
 
